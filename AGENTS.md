@@ -11,6 +11,7 @@ Build and maintain a polished, bright-medieval-fantasy Roblox open-world RPG. Th
 5. Make the smallest coherent change. Preserve existing working systems and data schemas.
 6. Run static checks and actual Studio playtests when the tools are available. Clearly distinguish tested, statically reviewed, and unverified work.
 7. Update docs, asset manifests, and attribution when adding systems or third-party assets.
+8. For any environment/world-building task, load `.agents/skills/world-placement/SKILL.md` and follow its planning, placement-manifest, and verification gates before bulk placement.
 
 ## Roblox engineering rules
 - Use Luau with `--!strict` where practical and meaningful types for public module interfaces.
